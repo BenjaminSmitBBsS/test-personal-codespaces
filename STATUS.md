@@ -1,0 +1,101 @@
+# STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
+
+Laatst bijgewerkt: 24 december 2026, ronde 4 restpunten contrast/contact
+
+## Stand
+- Hoofdbron/live blijft `datalabcoach` variant 004
+  (datalabcoach.nl, noindex). Deze repo is de Antigravity-variant
+  met preview op dlc-4-ag2.bbss.pro (Cloudflare Pages Direct
+  Upload, geen GitHub-koppeling, noindex). `dlc2` is een aparte
+  ICM-testworkspace; Bens datalab.bbss.pro blijft ongemoeid.
+- Audit 24 dec tegen 004 (main dcf4b2d): content.json en llms.txt
+  byte-identiek (6 diensten, 34 termen, 42 tools, 4 tarieven,
+  prijzen €27,50 / €135–265 / €19,50 / €250–400 incl. btw).
+  Index liep achter op grijs, desktop-fit en compact contact.
+- Ben koos ronde 1 optie A: eerst veilig + gelijk aan 004,
+  EN daarna afmaken. Extra meegenomen op Bens aanwijzing:
+  mobiel geen fitView, taal-/themamenu-bug, llms.txt relatief,
+  contrast en toetsenbord in de menu's.
+- Ronde 1 staat klaar in een branch/PR voor Bens squash-merge.
+  Nog niets geupload naar de preview; upload alleen op Bens go,
+  daarna live controleren (desktop, tablet, mobiel, thema's).
+
+## Wat ronde 1 doet
+- [x] Docs van dlc2-identiteit naar dlc-4-ag2 herschreven
+- [x] deploy-pages.mjs naar project dlc-4-ag2 + domein
+      dlc-4-ag2.bbss.pro, content.en.json mee, harde poort
+      DEPLOY_GO=ja (zonder go stopt het script, getest)
+- [x] Grijs thema licht, bandvlak contrastveilig, formulier-
+      toelichting op band-muted
+- [x] Compacte CSS uit 004; passend schalen vanaf 768px,
+      mobiel normaal scrollen zonder horizontale overflow
+- [x] Menu-handlers eenmalig buiten renderSite; pijltjestoetsen,
+      Home/End en Escape werken, focus terug op de menuknop
+- [x] llms.txt-links relatief (./llms.txt)
+- [x] EN-switch behouden
+
+## Controle ronde 1
+- JS-syntax ok, content.json/content.en.json geldig (6/34/42),
+  llms.txt opnieuw genereren geeft geen verschil.
+- Lokale DOM-test (jsdom) alles pass: routes top/werk/assistent/
+  mensentaal/aanpak/tarief/contact/stack met inhoud, mobiel geen
+  transform op Stack, tekstbandklik N8N naar #tool-n8n, taalmenu
+  opent opnieuw na EN- en NL-switch, themamenu idem,
+  ArrowDown/Escape met focus, llms-link relatief.
+- Niet lokaal gerenderd gecontroleerd: echte layout op desktop/
+  tablet/mobiel (geen bruikbare headless browser in deze
+  omgeving). Dat gebeurt live na Bens upload-go; tot dan geen
+  "gefixt op alle schermen"-claim.
+
+## Open punten
+- [x] Ronde 1 squash-gemerged naar main (91589e9) op Bens
+      goedkeuring; mergen voortaan altijd squash, nooit normaal
+- [x] Ronde 2 hero NL squash-gemerged (main 57adcac), live op
+      GitHub Pages desktop gecontroleerd pass; Cloudflare-upload
+      wacht nog op Bens aparte go
+- [x] Ronde 3 squash-gemerged (main edfaf29)
+- [ ] Ronde 4 restpunten: mensentaal-index band-muted, contact en
+      tarief niet schalen; Ben checkt in Chrome voor Cloudflare-go
+- [ ] EN afmaken: services, glossary, assistantExamples,
+      assistantTools, stackGroups, freeVsPaid en stackTools in
+      content.en.json zijn nog Nederlands; formulierlabels en
+      knop "Persoonlijke assistent" hardcoded Nederlands
+- [ ] Repo is publiek en GitHub Pages beweegt mee met main;
+      privé maken / Pages uitzetten is Bens instellingskeuze
+- [x] Werk-contrast in Grijs gemeten (3,88:1) en in ronde 3
+      verhoogd via donkerder muted; placeholders idem
+- [ ] Achterstand op hoofdbron per ronde opnieuw controleren;
+      deze variant loopt niet automatisch mee met live-fixes
+
+## Harde regels
+- Niet deployen/uploaden zonder Bens expliciete go.
+- Eén bouwer tegelijk; geen parallel werk met de hoofdbron-chat.
+- noindex blijft aan tot Ben "openbaar" zegt.
+- Nederlandse commits, Ben merget squash-only.
+
+## Ronde 3 — mobiel, tablet/desktop en contrast (24 dec 2026)
+- Bens Chrome-meting op main 57adcac (GitHub Pages): mobiel
+  termenindex Mensentaal in kolom van 7,3px, pagina 22.285px hoog;
+  tablet/desktop fitView schaalde Mensentaal/Stack/Werk naar
+  6,4-8,9px met horizontale overflow; Grijs intro/kaarttekst Werk
+  3,88:1 en placeholders 1,23:1. Menu's, toetsenbord, llms-links,
+  N8N-klik, 90 routes NL+EN en deploy-poort waren in orde.
+- Fix: indexlabel + termenindex grid-column 1/-1; fitView schaalt
+  werk/mensentaal/stack nooit meer (normaal scrollen op leesbare
+  grootte, alle breedtes); ereader muted/band-muted #1B1916
+  (4,69:1 op bg, 5,92:1 op band); placeholders expliciet muted
+  met opacity 1.
+- Nog niet geupload naar Cloudflare; eerst Bens Chrome-check na
+  merge, upload alleen op zijn aparte go.
+
+## Ronde 4 — twee restpunten (24 dec 2026)
+- Mensentaal-index omschrijvingen + label in Licht 2,55:1
+  (--muted op donker bandvlak) -> --band-muted, alleen binnen
+  .gloss zodat Stack-pagina muted houdt. Licht nu 6,82:1,
+  andere thema's 5,92-7,46:1.
+- Contact horizontale overflow tablet/desktop (scrollWidth
+  1.033/1.704px) door fitView-schaling; tarief-intro desktop
+  schaalde naar 10,46px. Contact en tarief schalen nu ook nooit
+  meer: normaal scrollen. Alleen assistent, aanpak en detail-
+  pagina's houden de korte-pagina-fit.
+- Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check.
