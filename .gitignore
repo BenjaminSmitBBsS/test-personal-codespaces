@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+credentials*
+last-deploy.json
