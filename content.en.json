@@ -1,0 +1,2049 @@
+{
+  "siteSettings": {
+    "brandName": "datalab*coach",
+    "domain": "datalabcoach.nl",
+    "email": "info@datalabcoach.nl",
+    "mailtoHref": "mailto:info@datalabcoach.nl?subject=Free%20intake%20datalabcoach&body=Hi%2C%0A%0AWhat%20I%20want%20to%20build%3A%20%0AWhere%20I%20am%20stuck%3A%20",
+    "footerTagline": "Your digital workshop — build it yourself, with backup.",
+    "copyright": "© 2026 datalabcoach.nl",
+    "navigation": [
+      {
+        "code": "01",
+        "label": "Work",
+        "href": "#werk"
+      },
+      {
+        "code": "02",
+        "label": "Assistant",
+        "href": "#assistent"
+      },
+      {
+        "code": "03",
+        "label": "Plain English",
+        "href": "#mensentaal"
+      },
+      {
+        "code": "04",
+        "label": "Approach",
+        "href": "#aanpak"
+      },
+      {
+        "code": "05",
+        "label": "Pricing",
+        "href": "#tarief"
+      },
+      {
+        "code": "06",
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "marquee": [
+      {
+        "label": "Build it yourself",
+        "href": "#werk"
+      },
+      {
+        "label": "1-on-1 help",
+        "href": "#aanpak"
+      },
+      {
+        "label": "Personal assistant",
+        "href": "#assistent"
+      },
+      {
+        "label": "n8n",
+        "href": "#tool-n8n"
+      },
+      {
+        "label": "Composio",
+        "href": "#tool-composio"
+      },
+      {
+        "label": "Make.com",
+        "href": "#tool-make"
+      },
+      {
+        "label": "Zapier",
+        "href": "#tool-zapier"
+      },
+      {
+        "label": "Domain & DNS",
+        "href": "#tool-cloudflare"
+      },
+      {
+        "label": "VPS",
+        "href": "#tool-netcup-vps"
+      },
+      {
+        "label": "Cloudflare",
+        "href": "#tool-cloudflare"
+      },
+      {
+        "label": "GitHub",
+        "href": "#tool-github"
+      },
+      {
+        "label": "WordPress",
+        "href": "#tool-wordpress"
+      },
+      {
+        "label": "Crocoblock",
+        "href": "#tool-crocoblock"
+      },
+      {
+        "label": "Divi & Astra",
+        "href": "#tool-divi"
+      },
+      {
+        "label": "Payload CMS",
+        "href": "#tool-payload-cms"
+      },
+      {
+        "label": "Headless Astro",
+        "href": "#tool-astro"
+      },
+      {
+        "label": "CRM",
+        "href": "#stack"
+      },
+      {
+        "label": "Lumo AI",
+        "href": "#tool-lumo"
+      },
+      {
+        "label": "Coolify",
+        "href": "#tool-coolify"
+      },
+      {
+        "label": "Figma",
+        "href": "#tool-figma"
+      },
+      {
+        "label": "Proton Drive",
+        "href": "#tool-proton-drive"
+      },
+      {
+        "label": "Obsidian",
+        "href": "#tool-obsidian"
+      },
+      {
+        "label": "VS Code",
+        "href": "#tool-vs-code"
+      },
+      {
+        "label": "ChatGPT",
+        "href": "#tool-chatgpt"
+      },
+      {
+        "label": "Claude",
+        "href": "#tool-claude"
+      },
+      {
+        "label": "Grok",
+        "href": "#tool-grok"
+      },
+      {
+        "label": "Vibe",
+        "href": "#tool-vibe"
+      },
+      {
+        "label": "Replit",
+        "href": "#tool-replit"
+      },
+      {
+        "label": "Copilot",
+        "href": "#tool-copilot"
+      }
+    ],
+    "seo": {
+      "title": "datalabcoach.nl — Build your own website, hosting and CMS with 1-on-1 help",
+      "description": "No agency needed, just someone next to you when you get stuck. Build and manage your own domain, DNS, VPS, WordPress, Payload CMS and Astro. Start with a free intake."
+    }
+  },
+  "homePage": {
+    "hero": {
+      "subtitle": "1-on-1 coaching · website, hosting & AI",
+      "eyebrow": "Build it yourself, I sit next to you",
+      "sublabel": "datalabcoach.nl",
+      "headline": "You can do it yourself. I make sure it goes live.",
+      "body": "No agency and no mandatory subscription: your accounts, code and knowledge stay yours. We build your domain, hosting, CMS or personal AI assistant together.",
+      "primaryCtaLabel": "Free intake (20 min)",
+      "primaryCtaHref": "#contact",
+      "secondaryCtaLabel": "See how it works",
+      "secondaryCtaHref": "#werk",
+      "trustNote": "Online 1-on-1 via screen sharing · Fixed price agreed upfront · Incl. VAT"
+    },
+    "werkSection": {
+      "eyebrow": "01 · What you learn",
+      "headline": "Six building blocks. In order of pain.",
+      "intro": "From domain and DNS to your own VPS, GitHub, Cloudflare, WordPress or headless Astro with Payload CMS. Click any block for a clear explanation."
+    },
+    "mensentaalSection": {
+      "eyebrow": "03 · Plain English",
+      "headline": "Expensive words. Simple things.",
+      "intro": "DIY, DNS, VPS, CMS, CRM and headless explained without jargon. Click any term for the full story."
+    },
+    "aanpakSection": {
+      "eyebrow": "04 · Approach",
+      "headline": "Four steps. Zero surprises.",
+      "intro": "We work directly on your own project via screen sharing. You click and choose; I explain where and why."
+    },
+    "tariefSection": {
+      "eyebrow": "05 · Pricing",
+      "headline": "Clarity first. Then one fixed price.",
+      "intro": "Every project starts with a free 20-minute intake. Afterwards we agree on one fixed amount upfront — no hourly meter, no automatic renewal.",
+      "footnote": "All prices include 21% VAT. Exact amount agreed upfront after the free intake."
+    },
+    "contactSection": {
+      "eyebrow": "06 · Contact",
+      "headline": "Tell me in two sentences. Where are you stuck?",
+      "intro": "Send a short message or plan a free 20-minute intake. You get a reply within 1 business day.",
+      "personalNote": "1-on-1 online coaching by BENjamin Smit (BenBuilds Solutions).",
+      "ctaLabel": "Send an email",
+      "quickFacts": [
+        {
+          "label": "Format",
+          "value": "Online 1-on-1, screen sharing"
+        },
+        {
+          "label": "First step",
+          "value": "Free intake (20 min)"
+        },
+        {
+          "label": "Response",
+          "value": "Within 1 business day"
+        },
+        {
+          "label": "Pricing",
+          "value": "Fixed upfront, incl. VAT"
+        }
+      ]
+    },
+    "assistentSection": {
+      "eyebrow": "02 · Personal assistant",
+      "headline": "An assistant that never sleeps. You stay in control.",
+      "intro": "Automate recurring tasks without giving up control: capture inquiries, follow up on your calendar, prepare admin, or start your day with one summary.",
+      "toolsTitle": "Tools we use for this",
+      "note": "Everything runs on your own accounts or your own server. No lock-in.",
+      "ctaLabel": "Plan free intake (20 min)"
+    },
+    "stackSection": {
+      "eyebrow": "Stack",
+      "headline": "The full stack. What is free, and what costs money.",
+      "intro": "All tools we use, grouped by purpose. Click any tool for its own explanation page.",
+      "freeTitle": "Free vs. paid",
+      "teachTitle": "How we learn it together",
+      "teach": "Live 1-on-1 via screen sharing on your own accounts, with a clear checklist afterwards.",
+      "ctaLabel": "Plan free intake (20 min)"
+    }
+  },
+  "services": [
+    {
+      "order": 1,
+      "code": "01",
+      "slug": "domein-en-dns",
+      "title": "Domein & DNS",
+      "tag": "DNS · mail",
+      "description": "Een naam kiezen, registreren en zorgen dat website en e-mail allebei werken. Na een halfuur snap je wat een A-, MX- en TXT-record doet, zodat je nooit meer hoeft te gokken.",
+      "detailIntro": "Je domeinnaam is je adres op internet, bijvoorbeeld jouwbedrijf.nl. DNS is het telefoonboek dat dat adres vertaalt naar de computer waar je website staat, en dat ook regelt waar je e-mail heen gaat. Als dit klopt, werken website en mail allebei. Als het niet klopt, is je site onbereikbaar of komt mail niet aan, terwijl er verder niets stuk is.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We kiezen of controleren je domeinnaam, zetten hem op jouw naam en richten DNS in via Cloudflare. Daarna testen we live of je website opent én of een testmail aankomt."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Een A-record wijst je domein naar het adres van je server. Een CNAME-record wijst naar een andere naam, handig voor www. Een MX-record vertelt waar je e-mail bezorgd moet worden. Een TXT-record is een bewijsbriefje, bijvoorbeeld dat jij echt de eigenaar bent en dat je mail geen spam is. Meer heb je bijna nooit nodig."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Je snapt voortaan zelf wat er gebeurt als je verhuist van hosting of mail. Geen gokken meer, geen paniek als iemand zegt: pas even je DNS aan."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "Cloudflare DNS is gratis. Je domeinnaam zelf kost meestal een tientje per jaar bij de registrar waar je hem koopt, op jouw naam."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "code": "02",
+      "slug": "eigen-vps",
+      "title": "Eigen VPS",
+      "tag": "Hosting",
+      "description": "Weg uit trage, dure hostingpakketten. Een betaalbare VPS ingericht met Enhance, CloudPanel of Coolify — inclusief updates en back-ups die je zelf leert terugzetten.",
+      "detailIntro": "Een VPS is je eigen stukje server op internet: een computer die dag en nacht aanstaat en waar jouw websites en tools op draaien. In plaats van een traag, duur hostingpakket waar je niets mag, huur je bij Netcup een betaalbare VPS en richten we hem netjes in met Coolify of CloudPanel. Enhance bouw ik stap voor stap af.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We kiezen de juiste maat VPS, installeren Coolify of CloudPanel, zetten je eerste site erop en regelen automatische back-ups. Daarna leer je zelf een back-up terugzetten, zodat je dat ook durft als het echt nodig is."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Hosting is de plek waar je website woont. Een VPS is jouw eigen appartement in een groot gebouw: je deelt het gebouw, maar jouw deur, sleutel en inrichting zijn van jou. Een paneel zoals Coolify of CloudPanel is het dashboard waarmee je sites start, stopt en bijwerkt zonder moeilijke commando's."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Meer snelheid, meer vrijheid en vaak lagere kosten dan een hostingpakket. En alles staat op jouw account, dus niemand kan je buitensluiten."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "Coolify is gratis en open source. Een VPS bij Netcup kost een paar euro per maand, afhankelijk van de maat. Dat betaal je rechtstreeks aan Netcup, niet aan mij."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "code": "03",
+      "slug": "github-en-cloudflare",
+      "title": "GitHub & Cloudflare",
+      "tag": "Deploy",
+      "description": "Versiebeheer zonder angst om iets kapot te maken. Eenvoudige repo's, nette deployments en Cloudflare eroverheen als snelle DNS, cache en noodrem.",
+      "detailIntro": "GitHub is de plek waar de code van je website veilig bewaard wordt, met de complete geschiedenis erbij. Cloudflare zet daar een snelle, veilige laag overheen: DNS, cache zodat pagina's snel laden, en bescherming als er iets misgaat. Samen betekent dit: je kunt altijd terug naar een eerdere versie en je site blijft snel bereikbaar.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We maken een repo aan op jouw GitHub-account, zetten je site erin en spreken af hoe we werken: eerst een preview bekijken, pas daarna live. Cloudflare koppelen we aan je domein voor DNS en snelheid."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Een repo is de map met je hele project plus geschiedenis. Een commit is een bewaard moment: dit was de stand, met een korte uitleg erbij. Deployen is de nieuwe versie echt online zetten. Cache is een kopie dicht bij de bezoeker, zodat je pagina sneller opent."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Nooit meer angst om iets kapot te maken. Gaat er iets mis, dan zetten we de vorige versie terug. En elke bouwer, mens of AI, werkt netjes na elkaar in plaats van door elkaar."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "GitHub-basis en Cloudflare-basis zijn gratis. Kosten komen pas bij extra's zoals grote opslag of betaalde functies, en die bespreken we vooraf."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "code": "04",
+      "slug": "wordpress-en-crocoblock",
+      "title": "WordPress & Crocoblock",
+      "tag": "Bouw",
+      "description": "WordPress strak neerzetten en slim bouwen met Crocoblock en CrocoBuilder. Je leert welke bouwblokken écht waarde toevoegen en welke je beter uitlaat.",
+      "detailIntro": "WordPress is het bekendste systeem om zelf pagina's en berichten bij te houden. Crocoblock met CrocoBuilder voegt daar slimme bouwblokken aan toe: formulieren, overzichten, filters en velden die je zelf kunt aanpassen. Zo bouw je meer dan een standaard site, zonder dat alles maatwerkcode wordt.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We zetten WordPress strak neer: alleen de plugins die echt nodig zijn, updates en back-ups geregeld. Daarna bouwen we met Crocoblock de onderdelen die jij nodig hebt en leer je ze zelf aanpassen."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Een plugin is een extra functie die je in WordPress klikt, zoals een formulier. Een bouwblok is een kant-en-klaar stuk pagina, bijvoorbeeld een knop of een overzicht van je aanbod. Een veld is een invulvakje met een naam, zoals prijs of datum, dat overal op je site hetzelfde wordt getoond."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Je houdt zelf je site bij, zonder voor elke komma iemand te bellen. En je leert welke bouwblokken waarde toevoegen en welke je beter uitlaat, zodat je site snel en overzichtelijk blijft."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "WordPress is gratis en open source. Crocoblock werkt met licenties; ik werk met lifetime-licenties en leg je eerlijk uit wat voor jou het goedkoopst is."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "code": "05",
+      "slug": "divi-en-astra",
+      "title": "Divi & Astra",
+      "tag": "Thema",
+      "description": "Gewoon bouwen met thema's en licenties die je al hebt liggen. Snel een nette site live, zonder nieuwe maandlasten of verrassingen achteraf.",
+      "detailIntro": "Divi en Astra zijn thema's voor WordPress: de jas van je website, met bouwblokken om pagina's te maken. Heb je al een licentie liggen, dan bouwen we gewoon daarmee. Snel een nette site live, zonder nieuwe maandlasten of verrassingen achteraf.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We kiezen Divi of Astra op basis van wat je al hebt en wat je site moet doen. Daarna bouwen we de pagina's, zetten we Spectra erbij als dat helpt, en leer je zelf teksten en foto's aanpassen."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Een thema bepaalt hoe je site eruitziet: kleuren, lettertypes en indeling. Een licentie is je toegangsbewijs voor updates en ondersteuning. Lifetime betekent: één keer betaald, daarna geen jaarlijkse rekening meer."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Je gebruikt wat je al betaald hebt in plaats van opnieuw te kopen. En omdat Divi en Astra veel gebruikt worden, vind je overal uitleg als je zelf verder wilt."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "Astra en Spectra hebben een gratis basis. Divi is betaald, vaak als lifetime-licentie. We kijken eerst wat je al hebt liggen."
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "code": "06",
+      "slug": "headless-astro-en-payload-cms",
+      "title": "Headless Astro & Payload CMS",
+      "tag": "Headless",
+      "description": "Je teksten en velden beheren in Payload CMS of WordPress, en razendsnel tonen met Astro. Schoon, veilig en klaar om door te groeien voorbij zes pagina's.",
+      "detailIntro": "Headless betekent: de plek waar je teksten beheert en de website die bezoekers zien, zijn losgekoppeld. Je beheert inhoud in Payload CMS of WordPress en Astro toont het razendsnel als website. Schoon, veilig en klaar om door te groeien voorbij zes pagina's.",
+      "detailBlocks": [
+        {
+          "title": "Wat we samen doen",
+          "text": "We richten Payload CMS in met velden die passen bij jouw inhoud, bouwen de voorkant met Astro en zetten alles live via GitHub en Cloudflare. Jij leert daarna zelf pagina's en teksten aanpassen in het CMS."
+        },
+        {
+          "title": "De termen, simpel",
+          "text": "Een CMS is het beheerscherm waar je teksten en foto's invult. Headless betekent dat dat scherm los staat van de website zelf, zoals een keuken los van het restaurant. Astro is de bouwer die van je inhoud snelle, lichte pagina's maakt."
+        },
+        {
+          "title": "Wat jij eraan hebt",
+          "text": "Een snelle, veilige site die makkelijk groeit: nieuwe pagina's, talen of een tweede site erbij zonder opnieuw te beginnen. En omdat de voorkant los staat, is er minder om aan te vallen."
+        },
+        {
+          "title": "Gratis of betaald?",
+          "text": "Astro en Payload CMS zijn gratis en open source. Kosten zitten in je domein en hosting, net als bij de andere routes."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "order": 1,
+      "term": "DIY",
+      "slug": "diy",
+      "plainName": "doe het zelf",
+      "summary": "Jij klikt, jij kiest en elk account blijft op jouw naam staan.",
+      "practicalNote": "Ik wijs de logische route aan en trek je los waar je vastzit — daarna kun je het zonder mij.",
+      "aliases": [
+        "DIY"
+      ]
+    },
+    {
+      "order": 2,
+      "term": "DNS",
+      "slug": "dns",
+      "plainName": "je telefoonboek",
+      "summary": "Het register op internet dat zegt waar je website en e-mail wonen.",
+      "practicalNote": "Staat één regel scheef, dan komt je mail niet aan; staat alles goed, dan merk je er niets van.",
+      "aliases": [
+        "DNS"
+      ]
+    },
+    {
+      "order": 3,
+      "term": "VPS",
+      "slug": "vps",
+      "plainName": "je eigen stukje server",
+      "summary": "Een eigen computer in een datacenter die jij naar wens inricht.",
+      "practicalNote": "Goedkoper en sneller dan overvolle gedeelde hosting, zolang updates en back-ups eenmalig goed staan.",
+      "aliases": [
+        "VPS"
+      ]
+    },
+    {
+      "order": 4,
+      "term": "CMS",
+      "slug": "cms",
+      "plainName": "je boekenkast",
+      "summary": "Een scherm waar je teksten, foto's en pagina's aanpast zonder code.",
+      "practicalNote": "Je vult een veld in, klikt op opslaan en het staat live — nooit meer iemand mailen voor één zin.",
+      "aliases": [
+        "CMS"
+      ]
+    },
+    {
+      "order": 5,
+      "term": "CRM",
+      "slug": "crm",
+      "plainName": "je slimme adresboek",
+      "summary": "Eén plek voor elke aanvraag en klant: wie het is, wat ze vroegen en wat de volgende stap is.",
+      "practicalNote": "Zo vergeet je niemand terug te bellen en zie je meteen wat er nog openstaat.",
+      "aliases": [
+        "CRM"
+      ]
+    },
+    {
+      "order": 6,
+      "term": "Headless",
+      "slug": "headless",
+      "plainName": "losse etalage en magazijn",
+      "summary": "Je beheer (Payload CMS of WordPress) staat los van de voorkant die bezoekers zien (Astro).",
+      "practicalNote": "Dat maakt je site sneller, veiliger en makkelijker uit te breiden.",
+      "aliases": [
+        "Headless"
+      ]
+    },
+    {
+      "order": 7,
+      "term": "Domeinnaam",
+      "slug": "domeinnaam",
+      "plainName": "je adres op internet",
+      "summary": "De naam waarmee mensen je vinden, zoals datalabcoach.nl. Je huurt hem per jaar en hij staat op jouw naam.",
+      "practicalNote": "Zonder domeinnaam geen eigen website en geen e-mail op je eigen naam.",
+      "aliases": [
+        "domeinnaam",
+        "domein"
+      ]
+    },
+    {
+      "order": 8,
+      "term": "Hosting",
+      "slug": "hosting",
+      "plainName": "de plek waar je site woont",
+      "summary": "De computer waar je websitebestanden staan en die ze aan bezoekers laat zien.",
+      "practicalNote": "Trage hosting maakt elke pagina traag, hoe mooi hij ook is.",
+      "aliases": [
+        "hosting"
+      ]
+    },
+    {
+      "order": 9,
+      "term": "Server",
+      "slug": "server",
+      "plainName": "een computer die altijd aanstaat",
+      "summary": "Een computer in een datacenter die dag en nacht websites en tools draait.",
+      "practicalNote": "Jouw VPS is een stukje van zo'n server, alleen voor jou.",
+      "aliases": [
+        "server"
+      ]
+    },
+    {
+      "order": 10,
+      "term": "Repo",
+      "slug": "repo",
+      "plainName": "de map met geschiedenis",
+      "summary": "De map op GitHub met je hele project plus alle eerdere versies.",
+      "practicalNote": "Gaat er iets mis, dan zetten we een eerdere versie terug.",
+      "aliases": [
+        "repo's",
+        "repo"
+      ]
+    },
+    {
+      "order": 11,
+      "term": "Commit",
+      "slug": "commit",
+      "plainName": "een bewaard moment",
+      "summary": "Een vastgelegde wijziging in je repo, met een korte uitleg wat er veranderd is.",
+      "practicalNote": "Zo zie je altijd wie wat wanneer heeft aangepast.",
+      "aliases": [
+        "commit"
+      ]
+    },
+    {
+      "order": 12,
+      "term": "Deploy",
+      "slug": "deploy",
+      "plainName": "live zetten",
+      "summary": "De nieuwe versie van je site echt online zetten voor bezoekers.",
+      "practicalNote": "Bij mij eerst een preview bekijken, pas daarna deployen.",
+      "aliases": [
+        "deployments",
+        "deployment",
+        "deployen",
+        "deploy"
+      ]
+    },
+    {
+      "order": 13,
+      "term": "Preview",
+      "slug": "preview",
+      "plainName": "eerst kijken, dan live",
+      "summary": "Een testversie van je site die alleen jij ziet, voordat hij echt online gaat.",
+      "practicalNote": "Preview before execute: nooit live zetten wat je niet gezien hebt.",
+      "aliases": [
+        "preview"
+      ]
+    },
+    {
+      "order": 14,
+      "term": "Cache",
+      "slug": "cache",
+      "plainName": "kopie dicht bij de bezoeker",
+      "summary": "Een bewaarde kopie van je pagina, zodat hij sneller opent.",
+      "practicalNote": "Cloudflare regelt dit automatisch voor je.",
+      "aliases": [
+        "cache"
+      ]
+    },
+    {
+      "order": 15,
+      "term": "Plugin",
+      "slug": "plugin",
+      "plainName": "extra functie in WordPress",
+      "summary": "Een stukje software dat je in WordPress klikt voor een extra functie, zoals een formulier.",
+      "practicalNote": "Elke plugin is ook onderhoud: alleen installeren wat echt nodig is.",
+      "aliases": [
+        "plugins",
+        "plugin"
+      ]
+    },
+    {
+      "order": 16,
+      "term": "Thema",
+      "slug": "thema",
+      "plainName": "de jas van je website",
+      "summary": "Het ontwerp van je WordPress-site: kleuren, lettertypes en indeling. Divi en Astra zijn thema's.",
+      "practicalNote": "Wissel je van thema, dan blijft je inhoud staan.",
+      "aliases": [
+        "thema's",
+        "thema"
+      ]
+    },
+    {
+      "order": 17,
+      "term": "Licentie",
+      "slug": "licentie",
+      "plainName": "je toegangsbewijs",
+      "summary": "Het bewijs dat je software mag gebruiken en updates krijgt, bijvoorbeeld voor Crocoblock of Divi.",
+      "practicalNote": "Lifetime betekent: één keer betalen, geen jaarlijkse rekening.",
+      "aliases": [
+        "licenties",
+        "licentie",
+        "lifetime"
+      ]
+    },
+    {
+      "order": 18,
+      "term": "Workflow",
+      "slug": "workflow",
+      "plainName": "vaste route van stappen",
+      "summary": "Een vaste volgorde van stappen die automatisch wordt uitgevoerd, bijvoorbeeld aanvraag binnen, mail klaar, agenda bijgewerkt.",
+      "practicalNote": "n8n, Make.com en Zapier bouwen zulke workflows.",
+      "aliases": [
+        "workflows",
+        "workflow"
+      ]
+    },
+    {
+      "order": 19,
+      "term": "Back-up",
+      "slug": "back-up",
+      "plainName": "reservekopie",
+      "summary": "Een kopie van je site of gegevens die je terugzet als er iets misgaat.",
+      "practicalNote": "Een back-up telt pas als je hem een keer hebt teruggezet.",
+      "aliases": [
+        "back-ups",
+        "back-up"
+      ]
+    },
+    {
+      "order": 20,
+      "term": "A-record",
+      "slug": "a-record",
+      "plainName": "wijst naar je server",
+      "summary": "Een DNS-regel die je domeinnaam naar het adres van je server wijst.",
+      "practicalNote": "Verhuis je van server, dan pas je dit ene record aan.",
+      "aliases": [
+        "A-record"
+      ]
+    },
+    {
+      "order": 21,
+      "term": "MX-record",
+      "slug": "mx-record",
+      "plainName": "waar je mail heen gaat",
+      "summary": "Een DNS-regel die vertelt waar e-mail voor je domein bezorgd moet worden.",
+      "practicalNote": "Staat hij verkeerd, dan komt mail niet aan.",
+      "aliases": [
+        "MX-record"
+      ]
+    },
+    {
+      "order": 22,
+      "term": "TXT-record",
+      "slug": "txt-record",
+      "plainName": "bewijsbriefje in DNS",
+      "summary": "Een DNS-regel met tekst, bijvoorbeeld als bewijs dat jij de eigenaar bent of dat je mail geen spam is.",
+      "practicalNote": "Google en Microsoft vragen hier vaak om bij het koppelen.",
+      "aliases": [
+        "TXT-record"
+      ]
+    },
+    {
+      "order": 23,
+      "term": "CNAME",
+      "slug": "cname",
+      "plainName": "verwijzing naar een andere naam",
+      "summary": "Een DNS-regel die naar een andere naam wijst in plaats van naar een adres, handig voor www.",
+      "practicalNote": "Zo hoef je maar op één plek iets aan te passen.",
+      "aliases": [
+        "CNAME"
+      ]
+    },
+    {
+      "order": 24,
+      "term": "SSL",
+      "slug": "ssl",
+      "plainName": "het slotje in de browser",
+      "summary": "De versleuteling tussen bezoeker en website, zichtbaar als https en een slotje.",
+      "practicalNote": "Cloudflare regelt dit gratis voor je domein.",
+      "aliases": [
+        "SSL",
+        "https"
+      ]
+    },
+    {
+      "order": 25,
+      "term": "API",
+      "slug": "api",
+      "plainName": "de stekker tussen programma's",
+      "summary": "Een vaste manier waarop programma's met elkaar praten en gegevens uitwisselen.",
+      "practicalNote": "Composio gebruikt API's om je assistent aan apps te koppelen.",
+      "aliases": [
+        "API's",
+        "API"
+      ]
+    },
+    {
+      "order": 26,
+      "term": "Agent",
+      "slug": "agent",
+      "plainName": "assistent die zelf stappen zet",
+      "summary": "Een AI die niet alleen antwoordt, maar zelf stappen uitvoert: zoeken, klaarzetten, controleren.",
+      "practicalNote": "Jij blijft de baas: belangrijke stappen keur je eerst goed.",
+      "aliases": [
+        "agents",
+        "agent"
+      ]
+    },
+    {
+      "order": 27,
+      "term": "Prompt",
+      "slug": "prompt",
+      "plainName": "je opdracht aan de AI",
+      "summary": "De instructie die je aan een AI geeft. Hoe duidelijker de prompt, hoe beter het resultaat.",
+      "practicalNote": "Vaste instructies in gewone taal maken je assistent voorspelbaar.",
+      "aliases": [
+        "prompts",
+        "prompt"
+      ]
+    },
+    {
+      "order": 28,
+      "term": "Open source",
+      "slug": "open-source",
+      "plainName": "code die iedereen mag zien",
+      "summary": "Software waarvan de code openbaar is en die je gratis mag gebruiken, zoals WordPress, Astro en Payload CMS.",
+      "practicalNote": "Geen lock-in: je kunt altijd overstappen.",
+      "aliases": [
+        "open source"
+      ]
+    },
+    {
+      "order": 29,
+      "term": "Dashboard",
+      "slug": "dashboard",
+      "plainName": "je overzichtsscherm",
+      "summary": "Het scherm waar je alles ziet en bedient, zoals Coolify of CloudPanel voor je server.",
+      "practicalNote": "Eén plek in plaats van tien losse instellingen.",
+      "aliases": [
+        "dashboard",
+        "paneel"
+      ]
+    },
+    {
+      "order": 30,
+      "term": "Database",
+      "slug": "database",
+      "plainName": "gestructureerde opslag",
+      "summary": "De plek waar gegevens netjes in tabellen staan, bijvoorbeeld klanten, boekingen of teksten.",
+      "practicalNote": "Payload CMS en WordPress bewaren hun inhoud in een database.",
+      "aliases": [
+        "database"
+      ]
+    },
+    {
+      "order": 31,
+      "term": "Cloud",
+      "slug": "cloud",
+      "plainName": "computers van een ander, via internet",
+      "summary": "Diensten die draaien op computers van een bedrijf als Google of Cloudflare, bereikbaar via internet.",
+      "practicalNote": "Handig en snel, maar je accounts blijven wel van jou.",
+      "aliases": [
+        "cloud"
+      ]
+    },
+    {
+      "order": 32,
+      "term": "SEO",
+      "slug": "seo",
+      "plainName": "gevonden worden in Google",
+      "summary": "Alles wat helpt dat je site goed gevonden wordt in zoekmachines.",
+      "practicalNote": "Een snelle site met duidelijke teksten is de basis.",
+      "aliases": [
+        "SEO"
+      ]
+    },
+    {
+      "order": 33,
+      "term": "Intake",
+      "slug": "intake",
+      "plainName": "eerste kennismaking",
+      "summary": "Een kort eerste gesprek van 20 minuten: wat wil je bouwen, wat heb je al, waar loop je vast?",
+      "practicalNote": "Gratis en zonder druk; daarna weet je precies waar je aan toe bent.",
+      "aliases": [
+        "intake"
+      ]
+    },
+    {
+      "order": 34,
+      "term": "Abonnement",
+      "slug": "abonnement",
+      "plainName": "maandelijks betalen",
+      "summary": "Een bedrag dat elke maand terugkomt voor een dienst of tool.",
+      "practicalNote": "Bij datalabcoach geen verplicht abonnement: het stopt vanzelf.",
+      "aliases": [
+        "abonnementen",
+        "abonnement"
+      ]
+    }
+  ],
+  "processSteps": [
+    {
+      "order": 1,
+      "stepNumber": 1,
+      "title": "20-minute intake",
+      "badge": "Step 01 · Free",
+      "description": "What do you want to build, what do you already have, and where are you stuck?",
+      "slug": "gratis-intake",
+      "detailIntro": "What do you want to build, what do you already have, and where are you stuck?",
+      "detailBlocks": [
+        {
+          "title": "What we discuss",
+          "text": "What do you want to build, what accounts and tools do you already have, and where are you stuck? We look at your real situation, not a standard package."
+        },
+        {
+          "title": "What you get",
+          "text": "After twenty minutes you know exactly what the first logical job is and roughly how much time it takes. If it does not fit, you will hear that honestly too."
+        },
+        {
+          "title": "What you need",
+          "text": "Just your question and twenty minutes. The intake is free and commits you to nothing; you book it through the contact form."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "stepNumber": 2,
+      "title": "Build together",
+      "badge": "Step 02 · Live 1-on-1",
+      "description": "We share screens and work directly on your own accounts. You click; I explain why.",
+      "slug": "samen-doen",
+      "detailIntro": "We share screens and work directly on your own accounts. You click; I explain why.",
+      "detailBlocks": [
+        {
+          "title": "How it works",
+          "text": "You share your screen and stay in the driver seat, on your own accounts. I watch along and explain where to click and, above all, why things work the way they do."
+        },
+        {
+          "title": "What you get",
+          "text": "You do not just build something that works, you understand how it fits together. That lets you adjust small things yourself later."
+        },
+        {
+          "title": "What you need",
+          "text": "A computer or tablet with internet and the logins of your own accounts. Those stay yours; I work with you, not instead of you."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "stepNumber": 3,
+      "title": "Written checklist",
+      "badge": "Step 03 · Clarity",
+      "description": "Afterwards you get a clear checklist of what is done and what the next steps are.",
+      "slug": "checklist",
+      "detailIntro": "Afterwards you get a clear checklist of what is done and what the next steps are.",
+      "detailBlocks": [
+        {
+          "title": "What you receive",
+          "text": "Afterwards you get a short written list of what is done, what is still to do and in which order. No thick report, just a list you can actually continue with."
+        },
+        {
+          "title": "What you get",
+          "text": "You will not stay stuck for weeks in \"almost there\". You see in black and white where you stand and what the next step is."
+        },
+        {
+          "title": "What you need",
+          "text": "Nothing extra. The checklist is part of the session and it is yours, even if you continue on your own afterwards."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "stepNumber": 4,
+      "title": "Keep going yourself",
+      "badge": "Step 04 · Independent",
+      "description": "Accounts, code and knowledge stay with you. No mandatory subscription.",
+      "slug": "zelf-door",
+      "detailIntro": "Accounts, code and knowledge stay with you. No mandatory subscription.",
+      "detailBlocks": [
+        {
+          "title": "What stays yours",
+          "text": "Accounts, code and knowledge stay with you. Everything is in your name and your environment, not in a system only I can access."
+        },
+        {
+          "title": "What you get",
+          "text": "If you do run into something later, you know exactly where to look and what to ask. No mandatory subscriptions to keep going."
+        },
+        {
+          "title": "If you want help",
+          "text": "If you cannot solve it yourself, you simply book a new session. We pick up where you left off, with your checklist at hand."
+        }
+      ]
+    }
+  ],
+  "pricingTiers": [
+    {
+      "order": 1,
+      "name": "Kickstart",
+      "slug": "kickstart",
+      "formatLabel": "1-on-1 session",
+      "priceLabel": "€ 27.50 incl. VAT",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "A focused 1-on-1 session to unblock one specific problem or set up your foundation.",
+      "highlights": []
+    },
+    {
+      "order": 2,
+      "name": "Boost trajectory",
+      "slug": "boost-traject",
+      "formatLabel": "Multiple sessions",
+      "priceLabel": "€ 135–265 incl. VAT",
+      "isFeatured": true,
+      "stopsAutomatically": true,
+      "description": "Step-by-step guidance to get your complete website, hosting or assistant live.",
+      "highlights": []
+    },
+    {
+      "order": 3,
+      "name": "Remote support",
+      "slug": "op-afstand",
+      "formatLabel": "Quick help",
+      "priceLabel": "€ 19.50 incl. VAT",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "Short remote check or fix when you just need a quick push in the right direction.",
+      "highlights": []
+    },
+    {
+      "order": 4,
+      "name": "CMS · CRM",
+      "slug": "cms-crm",
+      "formatLabel": "Full setup",
+      "priceLabel": "€ 250–400 incl. VAT",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "Complete setup of a headless CMS, CRM or automation workflow tailored to your business.",
+      "highlights": []
+    }
+  ],
+  "assistantExamples": [
+    {
+      "order": 1,
+      "title": "Aanvragen opvangen",
+      "description": "Een formulier of e-mail komt binnen. Je assistent maakt er een nette samenvatting en een conceptantwoord van. Jij leest, past aan en verstuurt.",
+      "slug": "aanvragen-opvangen",
+      "detailIntro": "Een formulier of e-mail komt binnen. Je assistent maakt er een nette samenvatting en een conceptantwoord van. Jij leest, past aan en verstuurt.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Komt er een formulier of e-mail binnen, dan zet je assistent de aanvraag netjes op een rij: wie het is, wat diegene wil en wat er nog ontbreekt. Daarbij komt een conceptantwoord in jouw toon."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Er gaat niets vanzelf de deur uit. Jij leest het concept, past aan wat nodig is en verstuurt zelf. Zo blijft het jouw antwoord, alleen zonder het uitzoekwerk vooraf."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Een formulier of mailbox waar aanvragen binnenkomen, plus een koppeling met n8n, Make.com of Zapier. In de intake kijken we wat je al hebt en wat de kortste route is."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Agenda en opvolging",
+      "description": "Afspraken klaarzetten, herinneringen sturen en een seintje geven als iemand nog niet heeft gereageerd. Niets valt meer tussen wal en schip.",
+      "slug": "agenda-en-opvolging",
+      "detailIntro": "Afspraken klaarzetten, herinneringen sturen en een seintje geven als iemand nog niet heeft gereageerd. Niets valt meer tussen wal en schip.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Je assistent zet afspraken klaar, stuurt herinneringen en geeft een seintje als iemand nog niet heeft gereageerd op je bericht of offerte."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij bepaalt wie wat krijgt en wanneer. De assistent bewaakt alleen de opvolging, zodat er niets blijft liggen omdat je het druk had."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Een agenda en mailbox die gekoppeld kunnen worden, bijvoorbeeld via n8n of Composio. We beginnen klein: eerst één soort afspraak of opvolging goed inrichten."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Administratie klaarzetten",
+      "description": "Klantgegevens bijwerken in je adresboek of CRM, factuurgegevens verzamelen en documenten op de juiste plek zetten.",
+      "slug": "administratie-klaarzetten",
+      "detailIntro": "Klantgegevens bijwerken in je adresboek of CRM, factuurgegevens verzamelen en documenten op de juiste plek zetten.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Klantgegevens worden bijgewerkt in je adresboek of CRM, factuurgegevens verzameld en documenten op de juiste plek gezet, in plaats van verspreid over downloads en mailboxen."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij controleert en keurt goed voordat er iets definitief wordt vastgelegd of verstuurd. De assistent doet het verzamel- en sorteerwerk."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "De plekken waar je gegevens nu staan: mailbox, adresboek of CRM en een vaste mappenstructuur. Met n8n of Make.com verbinden we die aan elkaar."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Dagstart in één bericht",
+      "description": "Elke ochtend één kort overzicht: belangrijke mail, je agenda en wat er nog openstaat. Zo begin je met overzicht in plaats van zoekwerk.",
+      "slug": "dagstart-in-een-bericht",
+      "detailIntro": "Elke ochtend één kort overzicht: belangrijke mail, je agenda en wat er nog openstaat. Zo begin je met overzicht in plaats van zoekwerk.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Elke ochtend krijg je één kort overzicht: de belangrijke mail, je agenda van vandaag en wat er nog openstaat aan opvolging."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij kiest wat er in het overzicht komt en waar je het leest. Het is een startpunt voor je dag, geen extra inbox die je moet bijhouden."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Toegang tot je mailbox en agenda voor de koppeling, bijvoorbeeld via n8n of Composio. In de intake bepalen we samen wat er wel en niet in je dagstart hoort."
+        }
+      ]
+    }
+  ],
+  "assistantTools": [
+    {
+      "order": 1,
+      "name": "n8n",
+      "plainName": "de motor",
+      "description": "De motor van je assistent. Je bouwt workflows als een stroomdiagram: er komt iets binnen, er gebeurt iets mee, er gaat iets uit. n8n kan op je eigen server draaien, zodat je gegevens meer in eigen hand blijven. Sterk als het serieus en groter wordt.",
+      "slug": "n8n",
+      "officialUrl": "https://n8n.io"
+    },
+    {
+      "order": 2,
+      "name": "Composio",
+      "plainName": "de stekkerdoos",
+      "description": "De stekkerdoos tussen je assistent en je apps. Composio koppelt veilig aan Gmail, Agenda, Drive en Slack, zodat je assistent daar mag lezen en klaarzetten zonder dat jij hoeft te programmeren of wachtwoorden te delen.",
+      "slug": "composio",
+      "officialUrl": "https://composio.dev"
+    },
+    {
+      "order": 3,
+      "name": "Make.com",
+      "plainName": "visueel bouwen",
+      "description": "Visueel bouwen met blokjes die je aan elkaar sleept. Je ziet precies wat er gebeurt, stap voor stap. Fijn om snel te starten en te begrijpen wat je assistent doet, voordat je groter gaat.",
+      "slug": "make",
+      "officialUrl": "https://www.make.com"
+    },
+    {
+      "order": 4,
+      "name": "Zapier",
+      "plainName": "de snelste start",
+      "description": "De snelste start: kant-en-klare koppelingen tussen duizenden apps, zonder techniek. Het simpelst om mee te beginnen; bij veel gebruik kunnen de kosten oplopen, en dan kijken we samen of n8n of Make.com goedkoper is.",
+      "slug": "zapier",
+      "officialUrl": "https://zapier.com"
+    }
+  ],
+  "stackGroups": [
+    {
+      "order": 1,
+      "title": "Code en repo's",
+      "tools": "GitHub · VS Code · HTML/CSS · Astro · Next.js",
+      "description": "Elke website of tool krijgt een eigen repo op GitHub. Zo zie je precies wat er veranderd is, kun je altijd terug naar een eerdere versie en blijft alles van jou.",
+      "freeNote": "Gratis: GitHub-basis en VS Code. Kosten: pas bij extra's zoals grote opslag of betaalde functies."
+    },
+    {
+      "order": 2,
+      "title": "Website en CMS",
+      "tools": "WordPress · Crocoblock/CrocoBuilder · Divi · Astra · Spectra · Elementor · Payload CMS · Pages CMS · Sveltia · Astro (headless)",
+      "description": "Van een eenvoudige WordPress-site die je zelf bijhoudt tot een snelle headless site met Payload CMS of Astro. Met Crocoblock, Divi, Astra, Spectra of Elementor als dat past, of juist Pages CMS en Sveltia als het simpel moet blijven. We kiezen wat past bij jouw inhoud, niet wat het nieuwste is.",
+      "freeNote": "Gratis: WordPress, Payload CMS en Astro zijn open source. Kosten: premium thema's en plugins zoals Divi of Crocoblock-licenties."
+    },
+    {
+      "order": 3,
+      "title": "Domein en hosting",
+      "tools": "Cloudflare (DNS, Pages en Workers) · eigen VPS bij Netcup · Coolify · CloudPanel · Enhance",
+      "description": "Je domein en e-mail netjes instellen met Cloudflare, je site snel en veilig online zetten op een eigen VPS bij Netcup met Coolify of CloudPanel, en back-ups regelen die je zelf kunt terugzetten. Enhance bouw ik stap voor stap af.",
+      "freeNote": "Gratis: Cloudflare-basis voor DNS en Pages. Kosten: je domeinnaam en een VPS of hostingpakket."
+    },
+    {
+      "order": 4,
+      "title": "Automatisering en assistent",
+      "tools": "n8n · Composio · Make.com · Zapier · Nod · Hermes Agents",
+      "description": "Een persoonlijke assistent die aanvragen opvangt, je agenda bijhoudt en administratie klaarzet, zoals mijn eigen Nod met Hermes Agents op mijn server. Jij keurt goed en verstuurt; de assistent doet het herhaalwerk.",
+      "freeNote": "Gratis starten kan met n8n op je eigen server. Kosten: Make.com, Zapier en Composio werken met abonnementen zodra je meer gebruikt."
+    },
+    {
+      "order": 5,
+      "title": "AI-assistenten inrichten",
+      "tools": "ChatGPT Dots / Code · Gemini Agents / Antigravity · Claude Duet / Code · GitHub Copilot / Codespaces · Grok Bots · Nod-bot op eigen server (via n8n) · Muse assistent & Muse Code · Vibe van Mistral (Frankrijk, gratis) · Lumo AI · Devin AI · Replit AI (apps, vroeger Cline) · Perplexity · Hermes Agents · Figma · v0 · Google Stitch",
+      "description": "Eén of twee AI-assistenten slim inrichten op accounts die al van jou zijn, met vaste instructies in gewone taal, zodat ze echt werk uit handen nemen. In mijn eigen team heeft iedereen een rol: Lumo bereidt voor, Gemini en Antigravity ontwerpen en bouwen mee, Perplexity controleert feiten, Muse bewaakt en controleert, Muse Code bouwt, en ChatGPT, Claude, Copilot en Grok zijn het controleteam. Nod is mijn eigen bot op mijn server en Hermes Agents verzetten werk op de achtergrond. Vibe van Mistral gebruik ik gratis, Devin bouwt af en Replit is de opvolger van Cline voor snelle apps.",
+      "freeNote": "Gratis: de basisversies van de meeste AI-tools, waaronder Vibe. Kosten: een betaald abonnement als je meer of sneller wilt. Ik roteer abonnementen bewust en stop wat niets oplevert."
+    },
+    {
+      "order": 6,
+      "title": "Kantoor en bestanden",
+      "tools": "Google Workspace · Gmail · Agenda · Drive · Proton Drive · Dropbox · Obsidian · Slack · Telegram · Beeper",
+      "description": "Google Workspace als kantoor met Gmail, Agenda en Drive op je eigen domein, Proton Drive als kluis voor belangrijke bestanden, Dropbox als doorgeefluik tussen mensen en AI's, Obsidian als tweede brein en Slack, Telegram en Beeper voor meldingen op één plek.",
+      "freeNote": "Gratis: Obsidian en de basis van Dropbox en Proton Drive. Kosten: Google Workspace per gebruiker en extra opslag als je groeit."
+    }
+  ],
+  "freeVsPaid": [
+    {
+      "label": "Gratis of open source",
+      "value": "GitHub-basis, VS Code, WordPress, Payload CMS, Astro, Cloudflare-basis, n8n op eigen server"
+    },
+    {
+      "label": "Meestal betaald",
+      "value": "Domeinnaam, VPS of hosting, premium licenties (Divi, Crocoblock), Make.com/Zapier/Composio bij meer gebruik, AI-abonnementen"
+    },
+    {
+      "label": "Bij mij",
+      "value": "Gratis intake van 20 minuten; daarna één vast bedrag vooraf, geen verplicht abonnement"
+    }
+  ],
+  "stackTools": [
+    {
+      "order": 1,
+      "slug": "github",
+      "name": "GitHub",
+      "group": "Bouwen & code",
+      "plainName": "de bewaarkluis van je code",
+      "what": "Hier staat de code van je website of tool in een eigen map, een repo, met de hele geschiedenis erbij.",
+      "benefit": "Er gaat nooit iets ongemerkt kapot: je ziet elke wijziging en kunt altijd terug naar hoe het gisteren was. En de code is van jou, niet van een bureau.",
+      "cost": "Basis gratis; ik gebruik een betaald team-account voor klantwerk.",
+      "learn": "We maken samen je eerste repo en zetten je site erin, stap voor stap.",
+      "aliases": [
+        "GitHub",
+        "repo's",
+        "repo"
+      ],
+      "officialLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "vs-code",
+      "name": "VS Code",
+      "group": "Bouwen & code",
+      "plainName": "de werkbank",
+      "what": "De editor waarin code wordt geschreven en aangepast, bij mij ook gewoon in de browser op mijn server.",
+      "benefit": "Je kunt vanaf elk apparaat meekijken en later zelf kleine dingen aanpassen, zonder dure software te installeren.",
+      "cost": "Gratis.",
+      "learn": "Ik laat je zien waar je moet zijn en wat je beter niet aanraakt.",
+      "aliases": [
+        "VS Code"
+      ],
+      "officialLinks": [
+        {
+          "label": "VS Code",
+          "url": "https://code.visualstudio.com"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "html-css",
+      "name": "HTML & CSS",
+      "group": "Bouwen & code",
+      "plainName": "de bakstenen en de verf",
+      "what": "HTML is de inhoud en structuur van een pagina, CSS bepaalt hoe het eruitziet. Meer is er voor veel sites niet nodig.",
+      "benefit": "Snelle, lichte pagina's zonder zware plugins, en je snapt zelf wat er op je pagina staat.",
+      "cost": "Gratis, het is de taal van het web zelf.",
+      "learn": "We beginnen klein: tekst en kleur aanpassen op je eigen pagina.",
+      "aliases": [
+        "HTML/CSS",
+        "HTML",
+        "CSS"
+      ],
+      "officialLinks": [
+        {
+          "label": "MDN Web Docs",
+          "url": "https://developer.mozilla.org"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "astro",
+      "name": "Astro",
+      "group": "Bouwen & code",
+      "plainName": "snel en licht bouwen",
+      "what": "Een bouwer die van je inhoud kant-en-klare, razendsnelle pagina's maakt.",
+      "benefit": "Je site laadt snel, scoort beter in Google en heeft weinig onderhoud nodig.",
+      "cost": "Gratis en open source.",
+      "learn": "Geschikt als je een snelle site wilt zonder ingewikkeld CMS.",
+      "aliases": [
+        "Astro"
+      ],
+      "officialLinks": [
+        {
+          "label": "Astro",
+          "url": "https://astro.build"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "nextjs",
+      "name": "Next.js",
+      "group": "Bouwen & code",
+      "plainName": "voor echte webapps",
+      "what": "Een raamwerk voor websites die meer moeten kunnen: inloggen, boeken, betalen, dashboards.",
+      "benefit": "Groeit je idee van website naar webapp, dan kan dat zonder opnieuw te beginnen.",
+      "cost": "Gratis en open source; hosting kan gratis starten.",
+      "learn": "Alleen als je project erom vraagt, niet omdat het hip is.",
+      "aliases": [
+        "Next.js"
+      ],
+      "officialLinks": [
+        {
+          "label": "Next.js",
+          "url": "https://nextjs.org"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "wordpress",
+      "name": "WordPress",
+      "group": "Website & CMS",
+      "plainName": "zelf je site bijhouden",
+      "what": "Het bekendste systeem om zelf pagina's, teksten en foto's te beheren zonder code.",
+      "benefit": "Je past zelf je openingstijden, prijzen en nieuws aan, wanneer het jou uitkomt.",
+      "cost": "Gratis en open source; je betaalt alleen hosting en eventueel premium extra's.",
+      "learn": "We richten het samen in en ik leer je de vijf knoppen die je echt nodig hebt.",
+      "aliases": [
+        "WordPress"
+      ],
+      "officialLinks": [
+        {
+          "label": "WordPress",
+          "url": "https://wordpress.org"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "crocoblock",
+      "name": "Crocoblock & CrocoBuilder",
+      "group": "Website & CMS",
+      "plainName": "blokken met superkrachten",
+      "what": "Een set uitbreidingen waarmee WordPress meer kan: formulieren, filters, boekingen, ledenpagina's en eigen soorten inhoud.",
+      "benefit": "Functies waar je anders dure losse diensten voor huurt, gewoon in je eigen site.",
+      "cost": "Betaalde licentie; ik heb een lifetime-licentie en zet het voor je klaar.",
+      "learn": "We bouwen samen één functie, daarna kun je de rest zelf herhalen.",
+      "aliases": [
+        "Crocoblock",
+        "CrocoBuilder"
+      ],
+      "officialLinks": [
+        {
+          "label": "Crocoblock",
+          "url": "https://crocoblock.com"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "divi",
+      "name": "Divi",
+      "group": "Website & CMS",
+      "plainName": "slepen en neerzetten",
+      "what": "Een visuele bouwer waarmee je pagina's maakt door blokken te slepen, zonder code.",
+      "benefit": "Je ziet meteen hoe het wordt en kunt zelf pagina's aanpassen.",
+      "cost": "Betaalde licentie; ik heb Divi 5 in mijn gereedschapskist.",
+      "learn": "Handig als je visueel werkt en snel resultaat wilt.",
+      "aliases": [
+        "Divi"
+      ],
+      "officialLinks": [
+        {
+          "label": "Divi",
+          "url": "https://www.elegantthemes.com/gallery/divi/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "astra",
+      "name": "Astra & Spectra",
+      "group": "Website & CMS",
+      "plainName": "licht en snel thema",
+      "what": "Astra is een licht WordPress-thema, Spectra voegt extra blokken toe aan de standaard editor.",
+      "benefit": "Snelle site zonder zware bouwer, toch netjes vormgegeven.",
+      "cost": "Basis gratis; ik gebruik de betaalde versie voor extra mogelijkheden.",
+      "learn": "Goede start als je site vooral informatief is.",
+      "aliases": [
+        "Astra",
+        "Spectra"
+      ],
+      "officialLinks": [
+        {
+          "label": "Astra",
+          "url": "https://wpastra.com"
+        },
+        {
+          "label": "Spectra",
+          "url": "https://wpspectra.com"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "elementor",
+      "name": "Elementor",
+      "group": "Website & CMS",
+      "plainName": "de bekende paginabouwer",
+      "what": "Een veelgebruikte visuele bouwer voor WordPress-pagina's.",
+      "benefit": "Veel voorbeelden en hulp te vinden; handig als je site er al mee gebouwd is.",
+      "cost": "Basis gratis, Pro betaald. Ik werk ermee als het er al staat, en bouw nieuw liever lichter.",
+      "learn": "We kijken samen of blijven of overstappen slimmer is.",
+      "aliases": [
+        "Elementor"
+      ],
+      "officialLinks": [
+        {
+          "label": "Elementor",
+          "url": "https://elementor.com"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "payload-cms",
+      "name": "Payload CMS",
+      "group": "Website & CMS",
+      "plainName": "inhoud los van de vorm",
+      "what": "Een modern CMS waarbij je inhoud apart staat van je website, die de inhoud razendsnel toont. Dat heet headless.",
+      "benefit": "Eén keer inhoud invoeren, overal gebruiken: site, app of nieuwsbrief. En geen plugin-jungle.",
+      "cost": "Gratis en open source.",
+      "learn": "Voor wie groter denkt dan een gewone website.",
+      "aliases": [
+        "Payload CMS"
+      ],
+      "officialLinks": [
+        {
+          "label": "Payload CMS",
+          "url": "https://payloadcms.com"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "pages-cms",
+      "name": "Pages CMS & Sveltia",
+      "group": "Website & CMS",
+      "plainName": "simpel beheren zonder WordPress",
+      "what": "Kleine beheerschermen waarmee je teksten van een snelle statische site aanpast, terwijl alles netjes in GitHub blijft staan.",
+      "benefit": "Zelf teksten wijzigen zonder database, updates of inlogstress.",
+      "cost": "Gratis en open source.",
+      "learn": "Ideaal voor een eenvoudige site die toch zelf te onderhouden moet zijn.",
+      "aliases": [
+        "Pages CMS",
+        "Sveltia"
+      ],
+      "officialLinks": [
+        {
+          "label": "Pages CMS",
+          "url": "https://pagescms.org"
+        },
+        {
+          "label": "Sveltia CMS",
+          "url": "https://github.com/sveltia/sveltia-cms"
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "group": "Hosting & servers",
+      "plainName": "de voordeur van je site",
+      "what": "Regelt je domeinverwijzingen (DNS), beveiliging, snelheid en het online zetten van snelle sites via Pages en Workers.",
+      "benefit": "Je site is snel, veilig en blijft online, ook als er veel bezoek komt.",
+      "cost": "Basis gratis; ik gebruik een betaald Workers-plan voor extra kracht.",
+      "learn": "We zetten je domein samen goed neer, dat is de basis van alles.",
+      "aliases": [
+        "Cloudflare",
+        "DNS",
+        "Pages",
+        "Workers"
+      ],
+      "officialLinks": [
+        {
+          "label": "Cloudflare",
+          "url": "https://www.cloudflare.com"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "netcup-vps",
+      "name": "Eigen VPS (Netcup)",
+      "group": "Hosting & servers",
+      "plainName": "je eigen stukje server",
+      "what": "Een eigen virtuele server waar ik websites, automatisering en tools op draai. Ik beheer er vijf, elk met een eigen taak.",
+      "benefit": "Geen trage gedeelde hosting en geen verrassingen: jij bepaalt wat erop draait.",
+      "cost": "Betaald per maand, maar vaak goedkoper dan losse diensten stapelen.",
+      "learn": "Ik leer je wat erop draait en hoe je meekijkt, zonder dat je systeembeheerder hoeft te worden.",
+      "aliases": [
+        "Netcup",
+        "eigen VPS",
+        "VPS"
+      ],
+      "officialLinks": [
+        {
+          "label": "Netcup",
+          "url": "https://www.netcup.com"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "coolify",
+      "name": "Coolify",
+      "group": "Hosting & servers",
+      "plainName": "apps met één klik online",
+      "what": "Een paneel op je eigen server waarmee je apps en websites uitrolt vanuit GitHub.",
+      "benefit": "Van idee naar live site in minuten, op je eigen server in plaats van dure platformen.",
+      "cost": "Gratis en open source; je betaalt alleen de server.",
+      "learn": "We zetten samen je eerste app live.",
+      "aliases": [
+        "Coolify"
+      ],
+      "officialLinks": [
+        {
+          "label": "Coolify",
+          "url": "https://coolify.io"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "slug": "cloudpanel",
+      "name": "CloudPanel",
+      "group": "Hosting & servers",
+      "plainName": "netjes hosting beheren",
+      "what": "Een overzichtelijk paneel voor klassieke hosting, vooral WordPress-sites met e-mail en databases.",
+      "benefit": "Rustig en voorspelbaar beheer voor gewone websites.",
+      "cost": "Gratis; je betaalt alleen de server.",
+      "learn": "Handig als je meerdere WordPress-sites netjes wilt beheren.",
+      "aliases": [
+        "CloudPanel"
+      ],
+      "officialLinks": [
+        {
+          "label": "CloudPanel",
+          "url": "https://www.cloudpanel.io"
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "enhance",
+      "name": "Enhance",
+      "group": "Hosting & servers",
+      "plainName": "hostingpaneel, in afbouw",
+      "what": "Een hostingpaneel dat ik gebruikte voor klantsites; ik verhuis dat werk stap voor stap naar mijn eigen servers met Coolify en CloudPanel.",
+      "benefit": "Voor jou betekent het: minder afhankelijkheid van één leverancier en lagere vaste kosten.",
+      "cost": "Betaald paneel; juist daarom bouw ik het af.",
+      "learn": "We kiezen samen de plek waar je site het goedkoopst en veiligst staat.",
+      "aliases": [
+        "Enhance"
+      ],
+      "officialLinks": [
+        {
+          "label": "Enhance",
+          "url": "https://enhance.com"
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "slug": "n8n",
+      "name": "n8n",
+      "group": "Automatisering",
+      "plainName": "de motor van je assistent",
+      "what": "Hiermee bouw je automatiseringen als stroomdiagram: als dit gebeurt, doe dan dat. Draait bij mij op eigen server.",
+      "benefit": "Herhaalwerk verdwijnt: aanvragen, herinneringen en administratie lopen vanzelf, jij keurt alleen goed.",
+      "cost": "Gratis op je eigen server; de cloudversie is betaald.",
+      "learn": "We beginnen met één taak die je elke week tijd kost.",
+      "aliases": [
+        "n8n"
+      ],
+      "officialLinks": [
+        {
+          "label": "n8n",
+          "url": "https://n8n.io"
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "slug": "make",
+      "name": "Make.com",
+      "group": "Automatisering",
+      "plainName": "visueel blokjes slepen",
+      "what": "Automatiseren door blokjes aan elkaar te slepen, met heel veel kant-en-klare koppelingen.",
+      "benefit": "Snel starten en makkelijk te begrijpen, ook zonder technische kennis.",
+      "cost": "Gratis starten; betaald zodra je meer automatiseert.",
+      "learn": "Goed eerste gereedschap om automatisering te leren kennen.",
+      "aliases": [
+        "Make.com"
+      ],
+      "officialLinks": [
+        {
+          "label": "Make.com",
+          "url": "https://www.make.com"
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "slug": "composio",
+      "name": "Composio",
+      "group": "Automatisering",
+      "plainName": "de stekkerdoos",
+      "what": "Koppelt je AI-assistent veilig aan apps zoals Gmail, Agenda, Drive en Slack, zonder dat je zelf hoeft te programmeren.",
+      "benefit": "Je assistent kan echt iets doen in je eigen accounts, met jouw toestemming en grenzen.",
+      "cost": "Gratis starten; betaald bij meer gebruik.",
+      "learn": "We koppelen eerst één app en testen rustig wat de assistent mag.",
+      "aliases": [
+        "Composio"
+      ],
+      "officialLinks": [
+        {
+          "label": "Composio",
+          "url": "https://composio.dev"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "slug": "zapier",
+      "name": "Zapier",
+      "group": "Automatisering",
+      "plainName": "de snelste start",
+      "what": "Kant-en-klare koppelingen tussen duizenden apps: als er hier iets gebeurt, doe daar iets.",
+      "benefit": "Binnen een kwartier je eerste automatisering, zonder code.",
+      "cost": "Gratis starten; bij veel gebruik lopen de kosten op, dan kijken we naar n8n of Make.com.",
+      "learn": "Perfect om te ontdekken wat automatisering voor je kan betekenen.",
+      "aliases": [
+        "Zapier"
+      ],
+      "officialLinks": [
+        {
+          "label": "Zapier",
+          "url": "https://zapier.com"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "slug": "nod",
+      "name": "Nod-bot",
+      "group": "Automatisering",
+      "plainName": "mijn eigen bot op eigen server, via n8n",
+      "what": "Mijn zelfgebouwde AI-assistent op mijn eigen server, verbonden met n8n. Hij bewaakt, meldt en zet dingen klaar.",
+      "benefit": "Het bewijs dat het kan: zo'n assistent bouw ik ook met jou, op jouw accounts en jouw regels.",
+      "cost": "Eigen bouw op eigen server; geen abonnement voor de klant nodig.",
+      "learn": "We kijken samen welke taak jouw assistent als eerste overneemt.",
+      "aliases": [
+        "Nod-bot",
+        "NOD bot",
+        "Nod"
+      ],
+      "officialLinks": []
+    },
+    {
+      "order": 23,
+      "slug": "hermes",
+      "name": "Hermes Agents",
+      "group": "Automatisering",
+      "plainName": "agents die werk verzetten",
+      "what": "AI-agents die zelfstandig taken uitvoeren op mijn server, bijvoorbeeld controleren en rapporteren.",
+      "benefit": "Werk dat blijft liggen wordt opgepakt, met een melding als het klaar is.",
+      "cost": "Draait op eigen server met gekozen AI-modellen.",
+      "learn": "Alleen inzetten waar het echt tijd bespaart, niet als speeltje.",
+      "aliases": [
+        "Hermes Agents",
+        "Hermes"
+      ],
+      "officialLinks": [
+        {
+          "label": "Hermes Agent",
+          "url": "https://hermes-agent.nousresearch.com"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "slug": "lumo",
+      "name": "Lumo AI",
+      "group": "AI-team",
+      "plainName": "de voorbereider",
+      "what": "Mijn vaste AI om werk voor te bereiden: plannen, teksten en bouwopdrachten zo klaarzetten dat uitvoeren makkelijk wordt.",
+      "benefit": "Jij krijgt geen losse ideeën maar een uitgewerkt plan waar we meteen mee aan de slag kunnen.",
+      "cost": "Betaald abonnement in mijn stack; voor jou is het inbegrepen in de begeleiding.",
+      "learn": "Ik leer je hoe je zelf zo'n voorbereiding vraagt aan je eigen AI.",
+      "aliases": [
+        "Lumo AI",
+        "Lumo"
+      ],
+      "officialLinks": [
+        {
+          "label": "Lumo AI",
+          "url": "https://lumo.proton.me"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "slug": "chatgpt",
+      "name": "ChatGPT Dots / Code",
+      "group": "AI-team",
+      "plainName": "de altijd-aan assistent van OpenAI",
+      "what": "ChatGPT is de bekende AI-assistent van OpenAI. Met Dots krijgt hij een eigen computer in de cloud en blijft hij tussen gesprekken door werken aan een doel. Code (Codex) is de bouwer die in je code werkt.",
+      "benefit": "Een assistent die zelfstandig doorwerkt en terugkomt met resultaat of een beslissing voor jou, terwijl de bouwer je website of tool aanpast in de repo.",
+      "cost": "ChatGPT basis gratis; Dots zit in betaalde plannen zoals Plus. Ik zet ChatGPT in als controle en reserve, niet als vaste kostenpost.",
+      "learn": "We geven jouw assistent één duidelijke verantwoordelijkheid en kijken samen wat hij oplevert.",
+      "aliases": [
+        "ChatGPT Dots / Code",
+        "ChatGPT Dots",
+        "Dots",
+        "ChatGPT",
+        "Codex"
+      ],
+      "officialLinks": [
+        {
+          "label": "ChatGPT",
+          "url": "https://chatgpt.com"
+        },
+        {
+          "label": "ChatGPT Dots",
+          "url": "https://chatgpt.com/dots"
+        },
+        {
+          "label": "OpenAI Codex",
+          "url": "https://openai.com/codex/"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "slug": "gemini",
+      "name": "Gemini Agents / Antigravity",
+      "group": "AI-team",
+      "plainName": "ontwerp en agents van Google",
+      "what": "Gemini is Google's AI-assistent voor vragen, teksten en ontwerp. Gemini Agents en Antigravity zijn de werkende kant: agents die plannen maken, code schrijven en taken uitvoeren, in de app, terminal of cloud.",
+      "benefit": "Snel een mooi eerste ontwerp en hulp in de Google-tools die je al gebruikt.",
+      "cost": "Inbegrepen bij mijn Google Workspace; basisversie gratis.",
+      "learn": "We richten Gemini in op jouw account, met jouw documenten als basis.",
+      "aliases": [
+        "Gemini Agents",
+        "Gemini",
+        "Antigravity"
+      ],
+      "officialLinks": [
+        {
+          "label": "Gemini",
+          "url": "https://gemini.google.com"
+        },
+        {
+          "label": "Google Antigravity",
+          "url": "https://antigravity.google/"
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "slug": "claude",
+      "name": "Claude Duet / Code",
+      "group": "AI-team",
+      "plainName": "de proactieve assistent van Anthropic",
+      "what": "Claude is de AI van Anthropic. Duet is de proactieve assistent die zelf meldt wat aandacht vraagt en doorwerkt op een eigen cloudcomputer; Claude Code is de bouwer in de terminal. Let op: Duet is in Europa nog niet beschikbaar, daar staat een wachtlijst.",
+      "benefit": "Sterk in lange teksten, zorgvuldig redeneren en code controleren. Een goed tweede paar ogen naast de bouwer.",
+      "cost": "Basis gratis; Duet en Code zitten in betaalde plannen. Ik gebruik Claude vooral als controle, zonder vast abonnement.",
+      "learn": "We laten Claude meekijken met een echt stuk werk en vergelijken eerlijk met de andere assistenten.",
+      "aliases": [
+        "Claude Duet / Code",
+        "Claude Duet",
+        "Duet",
+        "Claude Code",
+        "Claude"
+      ],
+      "officialLinks": [
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        },
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.ai/duet"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://claude.com/product/claude-code"
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "slug": "copilot",
+      "name": "GitHub Copilot / Codespaces",
+      "group": "AI-team",
+      "plainName": "hulp in je code en werkplek in de cloud",
+      "what": "Copilot is de AI-hulp van GitHub die meeschrijft en meedenkt in je code. Codespaces is een complete werkplek in de cloud, zodat je vanaf elk apparaat in je repo kunt werken.",
+      "benefit": "Sneller bouwen en overal kunnen werken, zonder eerst een computer in te richten.",
+      "cost": "Copilot heeft een gratis basis; Codespaces rekent gebruikstijd. Ik gebruik het als extra, niet als basis.",
+      "learn": "Handig als je af en toe zelf in je repo wilt kijken zonder installatie.",
+      "aliases": [
+        "GitHub Copilot",
+        "Copilot",
+        "Codespaces"
+      ],
+      "officialLinks": [
+        {
+          "label": "GitHub Copilot",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "label": "GitHub Codespaces",
+          "url": "https://github.com/features/codespaces"
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "slug": "grok",
+      "name": "Grok Bots",
+      "group": "AI-team",
+      "plainName": "AI-teamgenoten van xAI",
+      "what": "Grok is de AI van xAI. Grok Bots zijn genoemde AI-teamgenoten met elk een eigen taak, die werken op een gedeelde cloudcomputer en doorgaan als jij weg bent.",
+      "benefit": "Meerdere kleine assistenten met elk één taak, bijvoorbeeld onderzoek, opvolging of een dagstart.",
+      "cost": "Grok basis kan gratis; Bots zitten in betaalde plannen. Ik volg het als optie, zonder vaste kosten.",
+      "learn": "We vergelijken eerlijk of een Bot iets toevoegt naast je bestaande assistent.",
+      "aliases": [
+        "Grok Bots",
+        "Grok Bot",
+        "Grok"
+      ],
+      "officialLinks": [
+        {
+          "label": "Grok",
+          "url": "https://grok.com"
+        },
+        {
+          "label": "Grok Bot",
+          "url": "https://x.ai/bot"
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "slug": "muse",
+      "name": "Muse assistent",
+      "group": "AI-team",
+      "plainName": "de persoonlijke assistent",
+      "what": "Mijn assistent voor agenda, e-mail, administratie, herinneringen en controle van resultaten.",
+      "benefit": "Niets blijft liggen: afspraken, kosten en open punten worden bewaakt.",
+      "cost": "Betaalde assistent in mijn stack.",
+      "learn": "Zo'n assistent richten we ook voor jou in, op jouw accounts.",
+      "aliases": [
+        "Muse assistent",
+        "Muse"
+      ],
+      "officialLinks": [
+        {
+          "label": "Muse",
+          "url": "https://muse.ai"
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "slug": "muse-code",
+      "name": "Muse Code",
+      "group": "AI-team",
+      "plainName": "de bouwer in de terminal",
+      "what": "Een AI-bouwer die in de code van een repo werkt: bouwen, testen en aanpassen, met mij als controleur.",
+      "benefit": "Sneller bouwen zonder kwaliteitsverlies, omdat elke wijziging in GitHub zichtbaar blijft.",
+      "cost": "Betaald abonnement, bewust goedkoop gehouden in mijn stack.",
+      "learn": "Jij hoeft dit niet te leren; je ziet wel precies wat er gebouwd wordt.",
+      "aliases": [
+        "Muse Code"
+      ],
+      "officialLinks": [
+        {
+          "label": "Muse Code",
+          "url": "https://dev.meta.ai/products/muse-code"
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "slug": "vibe",
+      "name": "Vibe van Mistral",
+      "group": "AI-team",
+      "plainName": "de Franse AI, gratis versie",
+      "what": "Vibe is de AI-assistent van Mistral uit Frankrijk, vroeger Le Chat. Ik gebruik de gratis versie; mijn betaalde abonnement heb ik bewust gestopt omdat gratis voor mijn gebruik genoeg bleek.",
+      "benefit": "Een Europese AI als extra denker en controleur, zonder dat er een abonnement aan vastzit.",
+      "cost": "Gratis versie beschikbaar; betaald kan, maar dat heb ik gestopt. Let op de privacy-instelling voor training, die zetten we samen goed.",
+      "learn": "We zetten Vibe in als tweede mening bij een plan of tekst.",
+      "aliases": [
+        "Vibe van Mistral",
+        "Vibe Mistral",
+        "Vibe",
+        "Mistral"
+      ],
+      "officialLinks": [
+        {
+          "label": "Vibe (Mistral)",
+          "url": "https://chat.mistral.ai"
+        },
+        {
+          "label": "Mistral AI",
+          "url": "https://mistral.ai"
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "slug": "devin",
+      "name": "Devin AI",
+      "group": "AI-team",
+      "plainName": "de autonome bouwer",
+      "what": "Devin is een AI-bouwer die zelfstandig aan een opdracht werkt in een repo en een kant-en-klare wijziging oplevert. In mijn stack bouwt hij af; ik laat het abonnement stoppen.",
+      "benefit": "Laat zien wat autonome bouwers kunnen, maar ook waarom controle en kostenbewaking nodig blijven.",
+      "cost": "Betaald; bij mij stopt het, omdat Lumo en Muse Code het werk overnemen.",
+      "learn": "Jij hoeft dit niet te leren; je ziet wel hoe ik bouwers aanstuur en controleer.",
+      "aliases": [
+        "Devin AI",
+        "Devin"
+      ],
+      "officialLinks": [
+        {
+          "label": "Devin",
+          "url": "https://devin.ai"
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "slug": "replit",
+      "name": "Replit AI",
+      "group": "AI-team",
+      "plainName": "apps bouwen in de browser",
+      "what": "Replit is een online werkplek om apps te bouwen met AI-hulp, direct in de browser. Het nam Cline over, de bouwer die ik vroeger gebruikte.",
+      "benefit": "Snel een idee als werkende app zien, zonder iets te installeren. Handig voor een eerste proefversie.",
+      "cost": "Gratis starten; betaald voor meer kracht en publiceren. Ik gebruik het als try-out, niet als vaste basis.",
+      "learn": "We maken samen een kleine proef-app van jouw idee en beslissen daarna pas over echt bouwen.",
+      "aliases": [
+        "Replit AI",
+        "Replit",
+        "Cline"
+      ],
+      "officialLinks": [
+        {
+          "label": "Replit",
+          "url": "https://replit.com"
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "group": "AI-team",
+      "plainName": "de feitenzoeker",
+      "what": "Een zoek-AI die antwoorden geeft met bronnen erbij, handig om feiten en prijzen te controleren.",
+      "benefit": "Beslissingen op basis van bronnen in plaats van onderbuikgevoel.",
+      "cost": "Basis gratis; ik gebruik het als onderzoekslaag.",
+      "learn": "Ik leer je de juiste vragen stellen en bronnen controleren.",
+      "aliases": [
+        "Perplexity"
+      ],
+      "officialLinks": [
+        {
+          "label": "Perplexity",
+          "url": "https://www.perplexity.ai"
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "slug": "figma",
+      "name": "Figma, v0 & Google Stitch",
+      "group": "AI-team",
+      "plainName": "eerst zien, dan bouwen",
+      "what": "Ontwerptools om een website eerst als beeld te maken en te bespreken, voordat er code komt.",
+      "benefit": "Je ziet vooraf wat je krijgt en kunt bijsturen als het nog goedkoop is.",
+      "cost": "Figma betaald jaarplan in mijn stack; v0 en Stitch kunnen gratis starten.",
+      "learn": "We schetsen samen je pagina en bouwen daarna pas echt.",
+      "aliases": [
+        "Figma",
+        "v0",
+        "Google Stitch",
+        "Stitch"
+      ],
+      "officialLinks": [
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "v0",
+          "url": "https://v0.app"
+        },
+        {
+          "label": "Google Stitch",
+          "url": "https://stitch.withgoogle.com"
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "slug": "google-workspace",
+      "name": "Google Workspace",
+      "group": "Kantoor & bestanden",
+      "plainName": "het kantoor",
+      "what": "Gmail, Agenda, Drive en Documenten op je eigen domein, netjes aan elkaar gekoppeld.",
+      "benefit": "Professioneel e-mailen en samenwerken, en je assistent kan er veilig bij.",
+      "cost": "Betaald per gebruiker; ik gebruik het dagelijks.",
+      "learn": "We zetten je domein, e-mail en agenda in één keer goed neer.",
+      "aliases": [
+        "Google Workspace",
+        "Gmail",
+        "Agenda",
+        "Drive"
+      ],
+      "officialLinks": [
+        {
+          "label": "Google Workspace",
+          "url": "https://workspace.google.com"
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "slug": "proton-drive",
+      "name": "Proton Drive",
+      "group": "Kantoor & bestanden",
+      "plainName": "de kluis",
+      "what": "Versleutelde opslag voor belangrijke bestanden en back-ups, waar alleen jij bij kunt.",
+      "benefit": "Je belangrijkste documenten veilig, los van de rest.",
+      "cost": "Gratis starten; betaald voor meer ruimte.",
+      "learn": "We bepalen samen wat in de kluis hoort en wat niet.",
+      "aliases": [
+        "Proton Drive"
+      ],
+      "officialLinks": [
+        {
+          "label": "Proton Drive",
+          "url": "https://proton.me/drive"
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "slug": "dropbox",
+      "name": "Dropbox",
+      "group": "Kantoor & bestanden",
+      "plainName": "het doorgeefluik",
+      "what": "Een neutrale plek waar mijn AI's werk aan elkaar doorgeven: voorbereiding, bouw en controle netjes in mappen.",
+      "benefit": "Overzichtelijk samenwerken, ook als meerdere mensen of AI's aan je project werken.",
+      "cost": "Gratis basis is genoeg voor dit doorgeefluik.",
+      "learn": "Ik leer je een mappenstructuur die rust geeft.",
+      "aliases": [
+        "Dropbox"
+      ],
+      "officialLinks": [
+        {
+          "label": "Dropbox",
+          "url": "https://www.dropbox.com"
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "slug": "obsidian",
+      "name": "Obsidian",
+      "group": "Kantoor & bestanden",
+      "plainName": "het tweede brein",
+      "what": "Notities en kennis lokaal bewaard als gewone tekstbestanden, aan elkaar gelinkt.",
+      "benefit": "Je kennis blijft van jou en is over tien jaar nog te openen, zonder abonnement.",
+      "cost": "Gratis voor eigen gebruik.",
+      "learn": "We zetten een simpele structuur op voor je ideeën en procedures.",
+      "aliases": [
+        "Obsidian"
+      ],
+      "officialLinks": [
+        {
+          "label": "Obsidian",
+          "url": "https://obsidian.md"
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "slug": "communicatie",
+      "name": "Slack, Telegram & Beeper",
+      "group": "Kantoor & bestanden",
+      "plainName": "meldingen op één plek",
+      "what": "Kanalen waar meldingen van automatisering en assistenten binnenkomen, gebundeld in plaats van verspreid.",
+      "benefit": "Je ziet in één oogopslag wat er gebeurd is en wat aandacht vraagt.",
+      "cost": "Basis gratis; sommige extra's betaald en bewust geroteerd.",
+      "learn": "We richten één meldingskanaal in dat bij jou past.",
+      "aliases": [
+        "Slack",
+        "Telegram",
+        "Beeper"
+      ],
+      "officialLinks": [
+        {
+          "label": "Slack",
+          "url": "https://slack.com"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://telegram.org"
+        },
+        {
+          "label": "Beeper",
+          "url": "https://www.beeper.com"
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "slug": "gestopt",
+      "name": "Bewust gestopt of gratis",
+      "group": "Kantoor & bestanden",
+      "plainName": "kostenbewust kiezen",
+      "what": "Tools die ik gebruikte en bewust heb gestopt, afgebouwd of naar gratis heb teruggebracht: Vibe van Mistral draait nu gratis, Devin stopt, en Cline is opgegaan in Replit.",
+      "benefit": "Jij profiteert van die les: geen stapel abonnementen, alleen wat echt werkt.",
+      "cost": "Gestopt betekent: nul euro. Zo hoort het als iets niets meer oplevert.",
+      "learn": "We kijken samen welke abonnementen jij kunt schrappen.",
+      "aliases": [
+        "bewust gestopt"
+      ],
+      "officialLinks": []
+    }
+  ]
+}
