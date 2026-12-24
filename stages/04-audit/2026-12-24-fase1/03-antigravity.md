@@ -1,0 +1,18 @@
+﻿# Fase 1 Review - 03-antigravity
+- Datum: 2026-12-24
+- Repo: BBsSolutions-Hosting-FreemiumApps/dlc-4-ag2
+- Commit: 114fe2d
+- Rol: read-only review
+- Wijzigingen: geen
+
+Hieronder het read-only reviewrapport voor BBsSolutions-Hosting-FreemiumApps/dlc-4-ag2. Er zijn geen bestanden gewijzigd, geen commits of branches aangemaakt en geen bestanden toegevoegd.
+
+ID	Bestand/sectie	Bewijs/citaat	Ernst (P0-P3)	Categorie	Voorgestelde actie	Acceptatiecriteria	Zekerheid
+F-01	CONTEXT.md & STATUS.md	CONTEXT.md: "Eén stage tegelijk. Actuele stage staat in STATUS.md." In STATUS.md staan wel rondes (t/m ronde 48), maar geen expliciete vermelding van de actuele stage (0–5).	P2	Router-logica / Stage-indeling	Voeg bovenaan STATUS.md expliciet de actuele stage toe (bijv. Actuele stage: Stage 4 (Audit) of Stage 5 (Live)).	STATUS.md vermeldt eenduidig welke stage uit CONTEXT.md actief is.	Hoog
+F-02	deploy-pages.mjs	execFileSync("/opt/hatch/bin/cloudflare", ...) gebruikt een hardcoded Linux-pad.	P1	Deployconfiguratie	Documenteer in deploy-pages.mjs / README.md dat dit script alleen in de Linux-hatch-omgeving draait, of maak het pad configureerbaar via een env-var met fallback.	Deploy-script faalt niet onverwacht op afwijkende omgevingen of documenteert de vereiste runtime expliciet.	Hoog
+F-03	STATUS.md & AGENTS.md	STATUS.md: "Repo is publiek en GitHub Pages beweegt mee met main". AGENTS.md: "Geen automatische deploy bij een commit; uploaden alleen op Bens go."	P1	Deploy- / Publicatierisico	Zet GitHub Pages uit of maak de repo privé (zoals STATUS.md al als keuze van Ben noemt) zodat main-merges niet automatisch live gaan.	Alleen handmatige Direct Upload naar Cloudflare Pages (DEPLOY_GO=ja) publiceert wijzigingen.	Hoog
+F-04	SPEC.md & content.en.json	SPEC.md: services (6), glossary (34), assistantExamples (4), assistantTools (4), stackGroups (6), freeVsPaid (3) en stackTools (42) zijn in content.en.json nog Nederlands.	P2	Inconsistentie SPEC vs content	Vertaal de resterende Nederlandse secties in content.en.json in een aparte EN-ronde.	Alle 11 hoofdsleutels in content.en.json zijn volledig Engels.	Hoog
+F-05	SPEC.md & index.html	SPEC.md & STATUS.md: formulierlabels en knop "Persoonlijke assistent" staan nog hardcoded in het Nederlands in index.html.	P2	Inconsistentie SPEC vs code	Verplaats formulierlabels en de knoptekst naar content.json / content.en.json en render ze dynamisch.	index.html bevat geen hardcoded NL-copy meer in secties of formulieren.	Hoog
+F-06	STATUS.md & STATUS.md	Kopregel vermeldt ronde 48 header alle formaten, terwijl onder Open punten [ ] Ronde 48: header alle formaten; PR, Ben akkoord nog open staat.	P3	Documentatie / Status	Werk het vinkje bij zodra ronde 48 is gemerged/afgerond.	Kopregel en open-puntenlijst in STATUS.md zijn met elkaar in overeenstemming.	Hoog
+F-07	stages/01-startinfo/CONTEXT.md & stages/*/output/	stages/01-startinfo/CONTEXT.md verwijst naar output/startinfo.md, maar in stages/*/output/ staat alleen LEESMIJ.md.	P3	Ontbrekend bestand (CHECK)	Controleer of output/startinfo.md en het auditrapport in stages/04-audit/output/ nog toegevoegd moeten worden of dat STATUS.md volstaat.	Stage-outputs komen overeen met de verwijzingen in stages/*/CONTEXT.md.	Hoog
+F-08	llms.txt & generate-llms.py	CHECK: llms.txt (151 regels, 41.592 bytes) is aanwezig, maar exacte byte-identiteit met generate-llms.py kon in deze sessie niet worden geverifieerd door een PowerShell-quoting fout.	P3	Verificatie (CHECK)	Draai python generate-llms.py en controleer git diff llms.txt in een volgende bouwstap.	git diff llms.txt is leeg na uitvoeren van generate-llms.py.	Laag (CHECK)
